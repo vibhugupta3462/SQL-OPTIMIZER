@@ -1,0 +1,242 @@
+[
+  {
+    "qid": 0,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 13 AND o.ordered_at >= DATE '2025-10-30' GROUP BY c.id"
+  },
+  {
+    "qid": 1,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 16 AND o.ordered_at >= DATE '2020-10-09' GROUP BY c.id"
+  },
+  {
+    "qid": 2,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 10 AND o.ordered_at >= DATE '2026-06-20' GROUP BY c.id"
+  },
+  {
+    "qid": 3,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 12 AND o.ordered_at >= DATE '2022-11-21' GROUP BY c.id"
+  },
+  {
+    "qid": 4,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 7 AND o.ordered_at >= DATE '2021-08-10' GROUP BY c.id"
+  },
+  {
+    "qid": 5,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 0 AND o.ordered_at >= DATE '2024-04-23' GROUP BY c.id"
+  },
+  {
+    "qid": 6,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 9 AND o.ordered_at >= DATE '2020-08-05' GROUP BY c.id"
+  },
+  {
+    "qid": 7,
+    "template": "customer_orders",
+    "sql": "SELECT c.id, SUM(o.amount) AS total FROM customers c JOIN orders o ON o.customer_id = c.id WHERE c.region = 1 AND o.ordered_at >= DATE '2023-11-20' GROUP BY c.id"
+  },
+  {
+    "qid": 8,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 27 AND o.status = 4"
+  },
+  {
+    "qid": 9,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 10 AND o.status = 3"
+  },
+  {
+    "qid": 10,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 30 AND o.status = 4"
+  },
+  {
+    "qid": 11,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 44 AND o.status = 3"
+  },
+  {
+    "qid": 12,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 28 AND o.status = 3"
+  },
+  {
+    "qid": 13,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 6 AND o.status = 4"
+  },
+  {
+    "qid": 14,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 13 AND o.status = 4"
+  },
+  {
+    "qid": 15,
+    "template": "category_lines",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category = 0 AND o.status = 3"
+  },
+  {
+    "qid": 16,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 6.69 AND 80.65 GROUP BY p.id"
+  },
+  {
+    "qid": 17,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 72.58 AND 132.05 GROUP BY p.id"
+  },
+  {
+    "qid": 18,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 178.35 AND 268.52 GROUP BY p.id"
+  },
+  {
+    "qid": 19,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 351.4 AND 362.93 GROUP BY p.id"
+  },
+  {
+    "qid": 20,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 101.15 AND 165.96 GROUP BY p.id"
+  },
+  {
+    "qid": 21,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 81.96 AND 173.93 GROUP BY p.id"
+  },
+  {
+    "qid": 22,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 192.2 AND 288.53 GROUP BY p.id"
+  },
+  {
+    "qid": 23,
+    "template": "price_band",
+    "sql": "SELECT p.id, SUM(l.qty * l.discount) FROM lineitem l JOIN products p ON p.id = l.product_id WHERE p.price BETWEEN 74.37 AND 151.95 GROUP BY p.id"
+  },
+  {
+    "qid": 24,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 323.93 AND c.balance < 369.57 GROUP BY c.segment"
+  },
+  {
+    "qid": 25,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 287.13 AND c.balance < 5354.45 GROUP BY c.segment"
+  },
+  {
+    "qid": 26,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 3995.62 AND c.balance < 5956.43 GROUP BY c.segment"
+  },
+  {
+    "qid": 27,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 4708.34 AND c.balance < 7700.68 GROUP BY c.segment"
+  },
+  {
+    "qid": 28,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 1605.86 AND c.balance < 7779.0 GROUP BY c.segment"
+  },
+  {
+    "qid": 29,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 2853.48 AND c.balance < 5784.87 GROUP BY c.segment"
+  },
+  {
+    "qid": 30,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 1670.41 AND c.balance < 6526.22 GROUP BY c.segment"
+  },
+  {
+    "qid": 31,
+    "template": "segment_big_orders",
+    "sql": "SELECT c.segment, COUNT(*) FROM customers c JOIN orders o ON o.customer_id = c.id JOIN lineitem l ON l.order_id = o.id WHERE o.amount > 1130.45 AND c.balance < 5117.02 GROUP BY c.segment"
+  },
+  {
+    "qid": 32,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 6573 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 33,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 2089 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 34,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 5791 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 35,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 7538 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 36,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 8840 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 37,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 9428 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 38,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 7484 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 39,
+    "template": "customer_lookup",
+    "sql": "SELECT o.id FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.id = 6033 ORDER BY o.ordered_at DESC LIMIT 10"
+  },
+  {
+    "qid": 40,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (43, 37) AND l.qty > 4 GROUP BY o.status"
+  },
+  {
+    "qid": 41,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (42, 21) AND l.qty > 4 GROUP BY o.status"
+  },
+  {
+    "qid": 42,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (18, 19) AND l.qty > 4 GROUP BY o.status"
+  },
+  {
+    "qid": 43,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (46, 12) AND l.qty > 2 GROUP BY o.status"
+  },
+  {
+    "qid": 44,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (46, 37) AND l.qty > 2 GROUP BY o.status"
+  },
+  {
+    "qid": 45,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (1, 5) AND l.qty > 1 GROUP BY o.status"
+  },
+  {
+    "qid": 46,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (12, 45) AND l.qty > 4 GROUP BY o.status"
+  },
+  {
+    "qid": 47,
+    "template": "two_categories_qty",
+    "sql": "SELECT o.status, COUNT(*) FROM orders o JOIN lineitem l ON l.order_id = o.id JOIN products p ON p.id = l.product_id WHERE p.category IN (6, 8) AND l.qty > 7 GROUP BY o.status"
+  }
+]
